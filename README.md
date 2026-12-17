@@ -1,4 +1,5 @@
-# Career Track Analysis with SQL and Tableau
+# Career Track Analysis with SQL and PowerBI
+
 
 ## Project Overview
 
